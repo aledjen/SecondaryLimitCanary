@@ -1,0 +1,10 @@
+trigger: none
+pr:
+  branches:
+    include:
+      - main
+  paths:
+    include:
+      - never-matches/*
+steps:
+  - script: echo skipped
